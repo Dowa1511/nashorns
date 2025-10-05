@@ -1,0 +1,464 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    
+    background-color: #00C8FF;
+    color: #333;
+    overflow-x: hidden;
+}
+header {
+    margin-top: 0;
+    height: 100px;
+    width: 100vw;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    
+
+
+}
+
+body {
+  padding-top: 100px; 
+}
+
+nav {
+    display: flex;
+    padding: 1px 1px;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.logo{
+    height: 180px;
+}
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 44px 26px;
+    position: relative;
+    margin-top: 179px;
+}
+
+
+
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+
+
+}
+
+.nav-links {
+    flex: 1;
+    text-align: right;
+    margin-top: -260px;
+}
+
+.nav-links ul li::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #f44336;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+
+
+}
+
+.nav-links ul li:hover::after {
+    width: 100%;
+}
+.spoo {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('buggyimg/fifth.jpg');
+    /* background-color: #000; */
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+}
+.spoo h1 {
+    font-size: 3.0rem;
+    margin-bottom: 10px;
+    animation: slideIn 2s ease-out;
+}
+
+.spoo p {
+    font-size: 1.2rem;
+    animation: fadeIn 3s ease-in-out;
+}
+
+/* Keyframes for animations */
+@keyframes slideIn {
+    from {transform: translateX(-100%);}
+    to {transform: translateX(0);}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Sponsor Cards Section */
+.sponsors {
+    padding: 50px 20px;
+    text-align: center;
+    height: auto;
+    
+    background-color: #00C8FF; 
+    overflow: visible;
+}
+
+.carousel {
+    display: flex;
+    width: 100%;
+    padding: 0 20px;
+    height: auto;
+    flex-wrap:nowrap;
+    justify-content: center;
+    gap: 60px;
+    overflow: visible;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.sponsor-card {
+    background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    border-radius: 10px;
+    width: 350px;
+    padding: 30px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    scroll-snap-align: center;
+}
+
+.sponsor-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.sponsor-card img {
+    width: 250px;
+    height: 257px;
+    margin-bottom: 15px;
+    filter: grayscale(70%);
+    transition: filter 0.3s ease;
+}
+
+.sponsor-card:hover img {
+    filter: grayscale(0);
+}
+
+.sponsor-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.sponsor-card:hover h3 {
+    color: #0073e6;
+}
+
+.sponsor-card p {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Carousel Scrollbar Styling */
+.carousel::-webkit-scrollbar {
+    height: 10px;
+}
+.carousel::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 10px;
+}
+
+/* another sponsor */
+.sponsors1 {
+    padding: 50px 20px;
+    text-align: center;
+    height: auto;
+    /* background-color: #000; */
+    background-color: #00C8FF;
+    overflow: visible;
+}
+
+.carousel1 {
+    display: flex;
+    width: 100%;
+    padding: 0 20px;
+    height: auto;
+    flex-wrap:nowrap;
+    justify-content: center;
+    gap: 50px;
+    overflow: visible;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.sponsor-card1 {
+    background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    border-radius: 10px;
+    width: 300px;
+    padding: 30px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    scroll-snap-align: center;
+}
+
+.sponsor-card1:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.sponsor-card1 img {
+    width: 250px;
+    height: 257px;
+    margin-bottom: 15px;
+    filter: grayscale(70%);
+    transition: filter 0.3s ease;
+}
+
+.sponsor-card1:hover img {
+    filter: grayscale(0);
+}
+
+.sponsor-card1 h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.sponsor-card1:hover h3 {
+    color: #0073e6;
+}
+
+.sponsor-card1 p {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Carousel Scrollbar Styling */
+.carousel1::-webkit-scrollbar {
+    height: 10px;
+}
+.carousel1::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    /* Sponsors Section */
+    .sponsors,
+    .sponsors1 {
+        padding: 30px 10px;
+        text-align: center;
+        background-color: #00C8FF;
+    }
+
+    /* Carousel Adjustments */
+    .carousel,
+    .carousel1 {
+        display: flex;
+        flex-direction: column; /* Stack cards vertically */
+        gap: 20px; /* Smaller gap for mobile */
+        overflow: visible; /* Ensure visibility */
+        scroll-snap-type: y mandatory; /* Change scroll direction */
+        padding: 0;
+    }
+
+    /* Sponsor Cards Adjustments */
+    .sponsor-card,
+    .sponsor-card1 {
+        width: 10%; /* Adjust to fit mobile screens */
+        margin: 0 auto; /* Center align cards */
+        padding: 10px; /* Reduce padding for smaller screens */
+    }
+
+    .sponsor-card img,
+    .sponsor-card1 img {
+        width: 30%; /* Fit the image within the card */
+        height: auto; /* Maintain aspect ratio */
+    }
+
+    .sponsor-card h3,
+    .sponsor-card1 h3 {
+        font-size: 1rem; /* Reduce heading size */
+    }
+
+    .sponsor-card p,
+    .sponsor-card1 p {
+        font-size: 0.8rem; /* Reduce paragraph size */
+    }
+
+    /* Scrollbar Adjustments */
+    .carousel::-webkit-scrollbar,
+    .carousel1::-webkit-scrollbar {
+        height: 8px;
+    }
+    .carousel::-webkit-scrollbar-thumb,
+    .carousel1::-webkit-scrollbar-thumb {
+        background-color: #aaa; /* Slightly darker scrollbar */
+        border-radius: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Further Adjustments for Smaller Devices */
+    .sponsor-card,
+    .sponsor-card1 {
+        width: 95%; /* Maximize usage of available space */
+        padding: 15px; /* Further reduce padding */
+    }
+
+    .sponsor-card img,
+    .sponsor-card1 img {
+        width: 100%; /* Fully responsive images */
+    }
+
+    .sponsor-card h3,
+    .sponsor-card1 h3 {
+        font-size: 0.9rem;
+    }
+
+    .sponsor-card p,
+    .sponsor-card1 p {
+        font-size: 0.75rem;
+    }
+}
+
+footer {
+    background:black;
+    padding: 50px 0; /* Add proper padding */
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-top: 200px;
+}
+
+.container1 {
+    max-width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between; /* Even spacing between sections */
+    flex-wrap: wrap; /* Make it responsive */
+    gap: 20px; /* Adjust spacing between elements */
+}
+
+.footer-content {
+    flex: 1 1 300px; /* Flex grow/shrink for responsive layout */
+    text-align: center;
+}
+
+h4 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.footer-content p {
+    margin: 10px auto; /* Center align the text */
+    max-width: 200px;
+    line-height: 1.5; /* Improve readability */
+    color: #fff;
+}
+
+.footer-content ul {
+    padding: 0;
+    margin: 15px 0;
+    list-style-type: none;
+    
+}
+
+.list li {
+    position: relative;
+    padding: 8px 0; /* Reduce padding */
+    color: #fff;
+}
+
+.list li::before {
+    color:#fff;
+    content: '';
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 100%; /* Adjust positioning */
+    width: 0;
+    height: 2px;
+    background: #f18930;
+    transition: width 0.5s;
+}
+
+.list li:hover::before {
+    width: 70%; /* Visible underline on hover */
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    gap: 10px;
+}
+
+.social-icons li {
+    list-style: none;
+}
+
+.social-icons i {
+    color: white;
+    font-size: 25px;
+    transition: color 0.3s;
+}
+
+.social-icons i:hover {
+    color: #f18930;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f18930;
+}
+
+.bottom-bar {
+    background: #f18930;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+
+.bottom-bar p {
+    color: #343434;
+    margin: 0;
+    font-size: 16px;
+}

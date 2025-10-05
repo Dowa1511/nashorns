@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Team Members</title>
+    <link rel="stylesheet" href="team.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="logo/main.png" class="logo"></a>
+            <div class="nav-links" id="navLinks">
+              <i class="fa fa-times" onclick="hideMenu()"></i>
+    
+                <ul>
+                    <li><a href="index.html"> HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="sponsor.html">SPONSORS</a></li>
+                    <li><a href="team.html">TEAM</a></li>
+                    <li><a href="gallery.html">GALLERY</a></li>
+                    <li><a href="cont.html">CONTACT US</a></li>
+                    
+                    
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()" ></i>
+    
+        </nav>
+    </header>
+    <script>
+        var navLinks= document.getElementById("navLinks");
+        function showMenu(){
+          navLinks.style.right = "0";
+    
+        }
+        function hideMenu(){
+          navLinks.style.right = "-200px";
+    
+        }
+        document.querySelector('.fa').addEventListener('click', () => {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('show');
+    });
+    
+    
+    </script>
+    <section class="gallery-header">
+        <h1>Meet Our Team</h1>
+        <p>Working brains behind our team !!!</p>
+    </section>
+
+        <!-- Captain and Vice-Captain Section -->
+        <div class="team-container">
+            <div class="team-card special-card">
+                <div class="team-photo">
+                    <img src="members/captain nashorns[1].png" alt="Captain">
+                </div>
+                <h2>ADITYA SUTAR</h2>
+                <p class="role">Captain/Powertrain Lead</p>
+                <p>Email: adityasutar2230@gmail.com</p>
+                <p>Phone: +91 7447337430</p>
+            </div>
+
+            <div class="team-card special-card">
+                <div class="team-photo">
+                    <img src="members/ayush.jpg" alt="Vice Captain">
+                </div>
+                <h2>AYUSH VANDEKAR</h2>
+                <p class="role">Vice Captain</p>
+                <p>Email: ayushvandekar03@gmail.com</p>
+                <p>Phone: +91 8857997512</p>
+            </div>
+        </div>
+
+        <!-- Other Team Members Section -->
+        <div class="team-container">
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="members/omsurve.jpg" alt="Team Member">
+                </div>
+                <h2>OM SURVE</h2>
+                <p class="role">Suspension and Steering Lead</p>
+                <p>Email: Omajaysurve@gmail.com</p>
+                <p>Phone: +91 8010537988</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="members/kaustubh.jpg" alt="Team Member">
+                </div>
+                <h2>KAUSTUBH PARMAJ</h2>
+                <p class="role">Brakes Lead</p>
+                <p>Email: kaustubhparmaj@gmail.com</p>
+                <p>Phone: +91 9561847590</p>
+            </div>
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="members/ashutosh.jpg" alt="Team Member">
+                </div>
+                <h2>ASHUTOSH TAMBAT</h2>
+                <p class="role">Rollcage & Manufacturing Lead</p>
+                <p>Email: ashutoshtambat2015@gmail.com</p>
+                <p>Phone: +91 9309854523</p>
+            </div>
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="members/suyash.jpg" alt="Team Member">
+                </div>
+                <h2>SUYASH WAGADE</h2>
+                <p class="role">Marketing Lead</p>
+                <p>Email: suyashwagade@gmail.com</p>
+                <p>Phone: +91 9421101892</p>
+            </div>
+
+        </div>
+    </section>
+    <footer>
+        <div class="container1">
+            <div class="footer-content">
+                <h4>Contact Us</h4>
+                <p>Email: nashorns.pccoer@gmail.com</p>
+                <p>Phone: +91 74474 37430 <br>+91 88579 97512</p>
+                <p>Address: PCCOER,Ravet,Pune</p>
+            </div>
+            <div class="footer-content">
+                <h4>Quick Links</h4>
+                 <ul class="list">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="sponsor.html">SPONSORS</a></li>
+                    <li><a href="team.html">TEAM</a></li>
+                    <li><a href="gallery.html">GALLERY</a></li>
+                    <li><a href="cont.html">CONTACT US</a></li>
+                 </ul>
+            </div>
+            <div class="footer-content">
+                <h4>Follow Us</h4>
+                <ul class="social-icons">
+                    <a href="https://www.youtube.com/@teamnashornspccoer8685" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/teamnashorns/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/team-nashorns-pccoer/posts/?feedView=all" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </ul>
+                </div>
+        </div>
+        <div class="bottom-bar">
+            <p>&copy; 2024 Team Nashorns.All rights reserved</p>
+        </div>
+    </footer>
+</body>
+</html>

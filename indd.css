@@ -1,0 +1,389 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+header {
+    height: 100px;
+    width: 100vw;
+    background-color: black;
+    position: fixed;
+    z-index: 1000; 
+}
+
+nav {
+    display: flex;
+    padding: 1px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex; 
+}
+
+nav ul li {
+    list-style: none;
+    padding: 44px 26px;
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links {
+    flex: 1;
+    text-align: right;
+}
+
+.nav-links ul li::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #f44336;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.nav-links ul li:hover::after {
+    width: 100%;
+}
+
+.img {
+    background-image: url(buggyimg/home.jpg);
+    background-size: cover;
+    backdrop-filter: blur(6px);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 658px;
+}
+
+.text-box {
+    width: 90%;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.text-box h1 {
+    font-size: 62px;
+}
+
+.text-box p {
+    margin: 10px 0 40px;
+    font-size: 14px;
+}
+
+.hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 12px 34px;
+    font-size: 13px;
+    background: transparent;
+    cursor: pointer;
+    /* transition: background 0.5s, border 0.5s; */
+}
+
+.hero-btn:hover {
+    border: 1px solid #f44336;
+    background: #f44336;
+}
+
+/* Driven Section */
+.driven {
+    background-color: #456f8a;
+    color: #333;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.driven h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* College Info Section */
+.college-info-section {
+    background: linear-gradient(135deg, #0db0fc, #828080);
+    color: #ffffff;
+    padding: 50px 0;
+    margin-top: 498px;
+}
+
+.college-header {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.college-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.college-text {
+    flex: 1 1 60%;
+    text-align: left;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    padding-right: 20px;
+}
+
+.college-image {
+    flex: 1 1 20%;
+    text-align: center;
+}
+
+.college-image img {
+    width: 100%;
+    max-height: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Our Legacy Section */
+.our-legacy {
+    background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #333;
+    font-weight: bold;
+}
+
+.legacy-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 800px;
+    background: linear-gradient(135deg, #023650, #000);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease-out;
+}
+
+.legacy-item img {
+    width: 35%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.legacy-item .content {
+    width: 55%;
+    text-align: left;
+    color: #bfbcbc;
+}
+
+.legacy-item h3 {
+    font-size: 1.8rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.legacy-item p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Countdown Container */
+.countdown-container {
+    background: linear-gradient(40deg, #44d6e9, #3f3bff);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.countdown-container h2 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    color: #f7f6fd;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.countdown div {
+    text-align: center;
+    background-color: #100f0f;
+    padding: 39px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.countdown .dynamic {
+    font-size: 4.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.countdown .static {
+    font-size: 2rem;
+    color: #fff;
+    margin-top: 1px;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: #f18930;
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #150303;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .img {
+        height: 50vh;
+    }
+
+    .text-box h1 {
+        font-size: 1.5rem;
+    }
+
+    .text-box p {
+        font-size: 1rem;
+    }
+
+    .hero-btn {
+        font-size: 0.9rem;
+        padding: 8px 20px;
+    }
+
+    .college-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .college-text {
+        padding-right: 0;
+    }
+
+    .college-image {
+        margin-top: 20px;
+    }
+
+    .our-legacy {
+        padding: 60px 10px;
+    }
+
+    .legacy-item {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .legacy-item img {
+        width: 80%;
+        max-width: 300px;
+        margin-bottom: 15px;
+    }
+
+    .legacy-item .content {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    .countdown {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .countdown div {
+        width: 100%;
+    }
+
+    .countdown .dynamic {
+        font-size: 2.5rem;
+    }
+
+    .countdown .static {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .college-info-section {
+        padding: 30px 10px;
+    }
+
+    .college-header {
+        font-size: 1.8rem;
+    }
+
+    .college-text {
+        font-size: 1rem;
+    }
+
+    .college-btn {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+
+    .our-legacy {
+        padding: 30px 5px;
+    }
+
+    .legacy-item img {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .legacy-item h3 {
+        font-size: 1.2rem;
+    }
+
+    .legacy-item p {
+        font-size: 0.8rem;
+    }}

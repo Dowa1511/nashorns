@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Team Nashorns</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="ind.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="logo/main.png" class="logo"></a>
+            <div class="nav-links" id="navLinks">
+              <i class="fa fa-times" onclick="hideMenu()"></i>
+    
+                <ul>
+                    <li><a href="index.html"> HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="sponsor.html">SPONSORS</a></li>
+                    <li><a href="team.html">TEAM</a></li>
+                    <li><a href="gallery.html">GALLERY</a></li>
+                    <li><a href="cont.html">CONTACT US</a></li>
+                    
+                    
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()" ></i>
+    
+        </nav>
+    </header>
+    <script>
+        var navLinks= document.getElementById("navLinks");
+        function showMenu(){
+          navLinks.style.right = "0";
+    
+        }
+        function hideMenu(){
+          navLinks.style.right = "-200px";
+    
+        }
+        document.querySelector('.fa').addEventListener('click', () => {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('show');
+    });
+    
+    
+    </script>
+    <!-- Header Section -->
+    <section class="abo">
+        <div class="container">
+            <h1>About Team Nashorns</h1>
+            <p>Pioneers in innovation, teamwork, and excellence at SAE BAJA India.</p>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission">
+        <div class="container">
+            <h2>Our Mission</h2>
+            <p>"At Team Nashorns, we aim to design, build, and race off-road vehicles that push the limits of engineering and innovation. Our mission is to compete at the highest level in SAE BAJA India and foster creativity, teamwork, and technical excellence among future engineers."</p>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section id="values">
+        <div class="container">
+            <h2>Our Core Values</h2>
+            <div class="values-grid">
+                <div class="value-item">
+                    <i class="fa fa-lightbulb"></i>
+                    <h3>Innovation</h3>
+                    <p>Pushing the boundaries of design and technology.</p>
+                </div>
+                <div class="value-item">
+                    <i class="fa fa-users"></i>
+                    <h3>Teamwork</h3>
+                    <p>Collaborating and learning from each other to achieve success.</p>
+                </div>
+                <div class="value-item">
+                    <i class="fa fa-trophy"></i>
+                    <h3>Excellence</h3>
+                    <p>Delivering top-notch performance in every aspect.</p>
+                </div>
+                <div class="value-item">
+                    <i class="fa fa-tools"></i>
+                    <h3>Resilience</h3>
+                    <p>Embracing challenges and finding creative solutions.</p>
+                </div>
+            </div>
+        </div>
+        
+<!-- Section to download the PPT -->
+<section class="download-section">
+    <h3>Download Our Official Sales Presentation</h3>
+    <p>Learn more about Team Nashorns by downloading our official presentation.</p>
+    <!-- Download link -->
+    <a href="official_ppt.pdf" download class="download-btn">Download Now</a>
+    <!-- View PDF button -->
+    <a href="official_ppt.pdf" target="_blank" class="view-btn">View PDF</a>
+  </section>
+  <section class="faq-section">
+    <h5>Frequently Asked Questions (FAQ)</h5>
+    <div class="faq-container">
+      
+      <!-- Question 1 -->
+      <div class="faq-item">
+        <button class="faq-question">What is SAE BAJA India?</button>
+        <div class="faq-answer">
+          <p>SAE BAJA India is an intercollegiate design competition where engineering students design, build, and race off-road vehicles. Teams must create a durable buggy capable of handling tough terrains and competing in various challenges.</p>
+        </div>
+      </div>
+      
+      <!-- Question 2 -->
+      <div class="faq-item">
+        <button class="faq-question">What is Team Nashorns?</button>
+        <div class="faq-answer">
+          <p>Team Nashorns is a dedicated group of engineering students from PCCoER College participating in SAE BAJA India. Our team focuses on innovation, teamwork, and excellence in building high-performance off-road buggies.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Who can participate in SAE BAJA India?</button>
+        <div class="faq-answer">
+          <p>Engineering students from recognized colleges and universities can participate by forming a team and registering for the competition. The event fosters innovation and real-world engineering skills.</p>
+        </div>
+      </div>
+  
+      <!-- Question 3 -->
+      <div class="faq-item">
+        <button class="faq-question">How can I support or sponsor Team Nashorns?</button>
+        <div class="faq-answer">
+          <p>We welcome support from individuals and organizations! Please visit our <a href="sponsor.html">Sponsorship Page</a> for more details or contact us directly through our <a href="cont.html">Contact Page</a>.</p>
+        </div>
+      </div>
+  
+      <!-- Question 4 -->
+      <div class="faq-item">
+        <button class="faq-question">How is the endurance race conducted?</button>
+        <div class="faq-answer">
+          <p>The endurance race is a 4-hour event where vehicles must complete as many laps as possible on a rugged off-road track, testing their durability and reliability.</p>
+        </div>
+      </div>
+      
+      <!-- Question 5 -->
+      <div class="faq-item">
+        <button class="faq-question">How often is the website updated?</button>
+        <div class="faq-answer">
+          <p>We regularly update the website with the latest news, events, and team progress. Check back often or subscribe to our newsletter for updates!</p>
+        </div>
+      </div>
+  
+      <!-- Question 6 -->
+      <div class="faq-item">
+        <button class="faq-question">What are the key events in the SAE BAJA competition?</button>
+        <div class="faq-answer">
+          <p>Key events include static evaluations like design and cost reports, and dynamic events like acceleration, hill climb, maneuverability, and endurance races.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What makes Team Nashorns unique?</button>
+        <div class="faq-answer">
+          <p>Team Nashorns stands out due to our innovative design approach, focus on teamwork, and commitment to excellence. Our rigorous testing ensures our buggy can withstand the toughest conditions.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How do we stay updated on Team Nashorns' progress?</button>
+        <div class="faq-answer">
+          <p>Follow us on our social media channels or subscribe to our newsletter. We regularly post updates about our preparation, achievements, and events.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How can I join Team Nashorns?</button>
+        <div class="faq-answer">
+          <p>We recruit dedicated students from PCCOER College with a passion for engineering and teamwork. Stay tuned for recruitment announcements or contact us directly.</p>
+        </div>
+      </div>
+      
+    </div>
+    <script>document.addEventListener('DOMContentLoaded', function () {
+        const questions = document.querySelectorAll('.faq-question');
+        
+        questions.forEach((question) => {
+          question.addEventListener('click', () => {
+            const answer = question.nextElementSibling;
+            answer.style.display = (answer.style.display === 'block') ? 'none' : 'block';
+          });
+        });
+      });
+      </script>
+  </section>
+  
+  
+    <footer>
+        <div class="container1">
+            <div class="footer-content">
+                <h4>Contact Us</h4>
+                <p>Email: nashorns.pccoer@gmail.com</p>
+                <p>Phone: +91 74474 37430 <br>+91 88579 97512</p>
+                <p>Address: PCCOER,Ravet,Pune</p>
+            </div>
+            <div class="footer-content">
+                <h4>Quick Links</h4>
+                 <ul class="list">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="sponsor.html">SPONSORS</a></li>
+                    <li><a href="team.html">TEAM</a></li>
+                    <li><a href="gallery.html">GALLERY</a></li>
+                    <li><a href="cont.html">CONTACT US</a></li>
+                 </ul>
+            </div>
+            <div class="footer-content">
+                <h4>Follow Us</h4>
+                <ul class="social-icons">
+                    <a href="https://www.youtube.com/@teamnashornspccoer8685" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/teamnashorns/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/team-nashorns-pccoer/posts/?feedView=all" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </ul>
+                </div>
+        </div>
+        <div class="bottom-bar">
+            <p>&copy; 2024 Team Nashorns.All rights reserved</p>
+        </div>
+    </footer>
+
+
+
+ 

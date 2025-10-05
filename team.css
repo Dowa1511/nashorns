@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    margin-top: 0;
+    height: 100px;
+    width: 100vw;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    
+
+
+}
+
+body {
+  padding-top: 100px; 
+}
+
+nav {
+    display: flex;
+    padding: 1px 1px;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.logo{
+    height: 180px;
+}
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 44px 26px;
+    position: relative;
+    margin-top: 179px;
+}
+
+
+
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+
+
+}
+
+.nav-links {
+    flex: 1;
+    text-align: right;
+    margin-top: -260px;
+}
+
+.nav-links ul li::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #f44336;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+
+
+}
+
+.nav-links ul li:hover::after {
+    width: 100%;
+}
+body {
+    background-color: #00C8FF;
+    
+    color: #333;
+}
+.gallery-header {
+    text-align: center;
+    padding: 80px 20px;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('buggyimg/fifth.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    animation: fadeInDown 1.5s ease-out;
+}
+
+.gallery-header h1 {
+    font-size: 3.5em;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.gallery-header p {
+    font-size: 1.3em;
+    
+    color: #ddd;
+}
+.team-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.team-section h1 {
+    font-size: 3.0em;
+    margin-bottom: 20px;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.team-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    /* background-color: #f1f3f8ec; */
+    margin-bottom: 40px;
+    margin-top: 45px;
+}
+
+.team-card {
+    background-color: #fff;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    
+}
+
+.team-photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover .team-photo img {
+    transform: scale(1.1);
+    
+}
+
+.team-card h2 {
+    font-size: 1.5em;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.role {
+    font-size: 1em;
+    color: #f44336;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.team-card p {
+    font-size: 0.9em;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* For Captain and Vice Captain */
+.special-card {
+    border: 2px solid #000000;
+    padding: 22px;
+    background-color:#fff;
+    
+}
+
+@media (max-width: 768px) {
+    .team-container {
+        flex-direction: column;
+        align-items: center;
+        
+    }
+
+    .team-card {
+        width: 100%;
+        max-width: 400px;
+        
+    }
+}
+footer {
+    background:black;
+    padding: 50px 0; 
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-top: 200px;
+}
+
+.container1 {
+    max-width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+}
+
+.footer-content {
+    flex: 1 1 300px; 
+    text-align: center;
+}
+
+h4 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.footer-content p {
+    margin: 10px auto; 
+    max-width: 200px;
+    line-height: 1.5; 
+    color: #fff;
+}
+
+.footer-content ul {
+    padding: 0;
+    margin: 15px 0;
+    list-style-type: none;
+    
+}
+
+.list li {
+    position: relative;
+    padding: 8px 0; 
+    color: #fff;
+}
+
+.list li::before {
+    color:#fff;
+    content: '';
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 100%; 
+    width: 0;
+    height: 2px;
+    background: #f18930;
+    transition: width 0.5s;
+}
+
+.list li:hover::before {
+    width: 70%; 
+}
+
+.social-icons {
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    gap: 10px;
+}
+
+.social-icons li {
+    list-style: none;
+    color: #fff;
+}
+
+.social-icons i {
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    transition: color 0.3s;
+}
+
+.social-icons i:hover {
+    color: #f18930;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f18930;
+}
+
+.bottom-bar {
+    background: #f18930;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+
+.bottom-bar p {
+    color: #343434;
+    margin: 0;
+    font-size: 16px;
+}

@@ -1,0 +1,353 @@
+/* Contact Us Page Styles */
+.contact-us-section {
+    padding: 50px 20px;
+    background-image: url(buggyimg/home1.png);
+    background-color: #000;
+    text-align: center;
+}
+header {
+    margin-top: 0;
+    height: 100px;
+    width: 100vw;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    
+
+
+}
+/* Header Section */
+.gallery-header {
+    text-align: center;
+    padding: 120px 20px;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('buggyimg/fifth.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    animation: fadeInDown 1.5s ease-out;
+}
+
+.gallery-header h1 {
+    font-size: 3.5em;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.gallery-header p {
+    font-size: 1.3em;
+    
+    color: #ddd;
+}
+body {
+  padding-top: 100px; 
+}
+
+nav {
+    display: flex;
+    padding: 1px 1px;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.logo{
+    height: 180px;
+}
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 44px 26px;
+    position: relative;
+    margin-top: 179px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+
+}
+
+.nav-links {
+    flex: 1;
+    text-align: right;
+    margin-top: -260px;
+}
+
+.nav-links ul li::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #f44336;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+
+
+}
+
+.nav-links ul li:hover::after {
+    width: 100%;
+}
+/* .container {
+    width: 100%;
+    background-color:#fff;
+    max-width: 1200px;
+    margin: auto;
+    border-radius: 40px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.contact-details p,
+.social-icons a,
+.whatsapp-chatbot p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: #000;
+}
+
+.social-icon {
+    font-size: 1.5rem;
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #f18930;
+}
+
+.whatsapp-chatbot a {
+    display: inline-block;
+    background-color: #25d366;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 30px;
+    transition: background-color 0.3s;
+    margin-bottom: 36px;
+}
+
+.whatsapp-chatbot a:hover {
+    background-color: #128c7e;
+}
+
+.whatsapp-btn i {
+    margin-right: 10px;
+}
+
+
+@media (max-width: 768px) {
+    .social-icons {
+        flex-direction: column;
+        gap: 10px;
+    }
+} */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.contact-section {
+    width: 80%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    margin-top: 78px;
+    color: #2c3e50;
+}
+
+.contact-info, .whatsapp-chatbot, .contact-details, .maps-section {
+    margin: 20px 0;
+}
+
+.contact-info p, .contact-details ul {
+    font-size: 16px;
+    color: #555;
+}
+
+.whatsapp-chatbot a {
+    display: inline-block;
+    background-color: #25d366;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 30px;
+    transition: background-color 0.3s;
+    margin-bottom: 36px;
+}
+
+.whatsapp-chatbot a:hover {
+    background-color: #128c7e;
+}
+
+.whatsapp-btn i {
+    margin-right: 10px;
+}
+
+.maps-section iframe {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-details ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.contact-details li {
+    margin: 10px 0;
+}
+
+.contact-details a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background:black;
+    padding: 50px 0; /* Add proper padding */
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-top: 200px;
+}
+
+.container1 {
+    max-width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between; /* Even spacing between sections */
+    flex-wrap: wrap; /* Make it responsive */
+    gap: 20px; /* Adjust spacing between elements */
+}
+
+.footer-content {
+    flex: 1 1 300px; /* Flex grow/shrink for responsive layout */
+    text-align: center;
+}
+
+h4 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.footer-content p {
+    margin: 10px auto; /* Center align the text */
+    max-width: 200px;
+    line-height: 1.5; /* Improve readability */
+    color: #fff;
+}
+
+.footer-content ul {
+    padding: 0;
+    margin: 15px 0;
+    list-style-type: none;
+    
+}
+
+.list li {
+    position: relative;
+    padding: 8px 0; /* Reduce padding */
+    color: #fff;
+}
+
+.list li::before {
+    color:#fff;
+    content: '';
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 100%; /* Adjust positioning */
+    width: 0;
+    height: 2px;
+    background: #f18930;
+    transition: width 0.5s;
+}
+
+.list li:hover::before {
+    width: 70%; /* Visible underline on hover */
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    gap: 10px;
+}
+
+.social-icons li {
+    list-style: none;
+}
+
+.social-icons i {
+    color: rgb(92, 82, 82);
+    font-size: 25px;
+    transition: color 0.3s;
+}
+
+.social-icons i:hover {
+    color: #f18930;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f18930;
+}
+
+.bottom-bar {
+    background: #f18930;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+
+.bottom-bar p {
+    color: #343434;
+    margin: 0;
+    font-size: 16px;
+}
+
